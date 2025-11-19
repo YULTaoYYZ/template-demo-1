@@ -1,0 +1,23 @@
+{
+  "name": "project-template",
+  "version": "1.0.0",
+  "description": "Minimal Node.js/Express template project for the Code Generation Platform",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "test": "node -e \"console.log('No tests defined yet')\""
+  },
+  "keywords": [
+    "template",
+    "express",
+    "code-generation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
+
